@@ -8,3 +8,6 @@ report.json
 enterprise_analytics/sessions/
 
 .DS_Store
+
+# Local secrets (copy .env.example to .env)
+.env

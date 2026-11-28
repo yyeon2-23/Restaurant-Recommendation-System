@@ -21,8 +21,9 @@ from urllib.request import Request, urlopen
 
 NAVER_LOCAL_API_URL = "https://openapi.naver.com/v1/search/local.json"
 DEFAULT_DISPLAY = 5
-DEFAULT_CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "REDACTED_CLIENT_ID__")
-DEFAULT_CLIENT_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "REDACTED__")
+# Credentials come only from the environment (see .env.example); never hard-code them.
+DEFAULT_CLIENT_ID = os.environ.get("NAVER_CLIENT_ID", "")
+DEFAULT_CLIENT_SECRET = os.environ.get("NAVER_CLIENT_SECRET", "")
 WALKING_ROUTE_FACTOR = 1.25
 WALKING_METERS_PER_MINUTE = 80
 RATE_LIMIT_RETRY_DELAYS = (1.0, 2.0, 4.0, 8.0, 12.0)

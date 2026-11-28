@@ -234,10 +234,10 @@ sh scripts/recommend.sh --help
 | `MM_NAVER_MAX_WORKERS` | `5` | Naver 음식 검색 동시 요청 수 |
 | `MM_STEP_TRACE` | 실행별 설정 | 웹 화면에 CLI 실행 단계를 표시할지 여부 |
 | `MM_VISUALIZER_SKIP_LIVE` | 없음 | HTML 리포트에서 추가 실시간 검색 생략 |
-| `NAVER_CLIENT_ID` | 코드 기본값 | Naver 지역 검색 Client ID 재정의 |
-| `NAVER_CLIENT_SECRET` | 코드 기본값 | Naver 지역 검색 Client Secret 재정의 |
+| `NAVER_CLIENT_ID` | 없음 (필수) | Naver 지역 검색 Client ID |
+| `NAVER_CLIENT_SECRET` | 없음 (필수) | Naver 지역 검색 Client Secret |
 
-Naver API 인증은 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` 환경변수 또는 `src/naver_restaurant_api.py`의 CLI 인자를 사용합니다. API 키 없이 개발·검증할 때는 `mock` provider를 사용하세요.
+Naver API 인증은 `NAVER_CLIENT_ID`, `NAVER_CLIENT_SECRET` 환경변수 또는 `src/naver_restaurant_api.py`의 CLI 인자로만 받습니다. 코드에는 키 기본값이 없습니다. `.env.example`을 `.env`로 복사해 값을 채운 뒤 `set -a; . ./.env; set +a`로 불러오세요. `.env`는 Git에 올라가지 않습니다. API 키 없이 개발·검증할 때는 `mock` provider를 사용하세요.
 
 ## 기업 제출용 데이터 분석
 
