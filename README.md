@@ -1,5 +1,14 @@
 # Restaurant Recommendation System
 
+## 프로젝트 개요
+
+| 항목 | 내용 |
+|---|---|
+| 수행 기간 | 2026.03.30 ~ 2026.06.23 |
+| 참여 형태 | 1인 개발 (기획·개발·문서: [yyeon2-23](https://github.com/yyeon2-23)) |
+| 사용 기술 | Python, Flask, `sh`·`jq` CLI 파이프라인, Naver 지역 검색 API, cloudflared·ngrok 터널(모바일 QR 접속) |
+| AI 코딩 도구 | OpenAI Codex (구현 보조), Claude Code (2026.11 저장소 정리: API 키 제거·문서 보완) |
+
 참가자의 음식 선호를 모바일 QR 설문으로 수집하고, 비슷한 취향끼리 그룹화한 뒤 그룹별 식당 한 곳을 추천하는 시스템입니다. 추천 엔진은 `sh`와 `jq` 중심의 CLI 파이프라인이며 Flask 웹 화면은 세션 운영, 모바일 입력, 실시간 CLI 표시와 결과 시각화를 담당합니다.
 
 ![현재 시스템 구조](docs/SystemDiagram.png)
